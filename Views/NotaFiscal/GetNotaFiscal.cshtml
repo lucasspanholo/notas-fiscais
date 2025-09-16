@@ -1,0 +1,27 @@
+@model ReadXML.Models.NotaFiscal
+
+<h2>Nota Fiscal</h2>
+
+<table class="table table-bordered table-striped">
+    <thead>
+    <tr>
+        <th>Número</th>
+        <th>CNPJ Prestador</th>
+        <th>CNPJ Tomador</th>
+        <th>Data de Emissão</th>
+        <th>Descrição</th>
+        <th>Valor Total (R$)</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td>@Model.NumeroNota</td>
+        <td>@Model.CnpjPrestador</td>
+        <td>@Model.CnpjTomador</td>
+        <td>@Model.DataEmissao.ToString("dd/MM/yyyy")</td>
+        <td>@Model.Descricao</td>
+        <td>@Model.ValorTotal.ToString("N2")</td>
+    </tr>
+    }
+    </tbody>
+</table>

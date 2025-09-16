@@ -1,0 +1,16 @@
+@{
+    ViewData["Title"] = "Upload de Nota Fiscal";
+}
+
+<h2>Upload de Nota Fiscal (XML)</h2>
+
+<form asp-action="UploadNotaFiscal" asp-controller="NotaFiscal" method="post" enctype="multipart/form-data">
+    <div class="form-group">
+        <label for="xmlFile">Selecione o arquivo XML:</label>
+        <input type="file" name="xmlFile" id="xmlFile" class="form-control" accept=".xml" required />
+    </div>
+
+    <br />
+
+    <button type="submit" class="btn btn-primary">Enviar</button>
+</form>

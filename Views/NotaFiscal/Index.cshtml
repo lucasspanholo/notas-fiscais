@@ -1,0 +1,29 @@
+@model IEnumerable<ReadXML.Models.NotaFiscal>
+
+<h2>Notas Fiscais</h2>
+
+<table class="table table-bordered table-striped">
+    <thead>
+    <tr>
+        <th>Número</th>
+        <th>CNPJ Prestador</th>
+        <th>CNPJ Tomador</th>
+        <th>Data de Emissão</th>
+        <th>Descrição</th>
+        <th>Valor Total (R$)</th>
+    </tr>
+    </thead>
+    <tbody>
+    @foreach (var nota in Model)
+    {
+        <tr>
+            <td>@nota.NumeroNota</td>
+            <td>@nota.CnpjPrestador</td>
+            <td>@nota.CnpjTomador</td>
+            <td>@nota.DataEmissao.ToString("dd/MM/yyyy")</td>
+            <td>@nota.Descricao</td>
+            <td>@nota.ValorTotal.ToString("N2")</td>
+        </tr>
+    }
+    </tbody>
+</table>
